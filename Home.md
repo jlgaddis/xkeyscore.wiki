@@ -10,4 +10,4 @@
 | `stig-rhel7-server-upstream` |  126 |   59 |    0 |     25 |  34 |  80.742210 |
 
 
-Statistics current as of commit: [711ab7c](https://github.com/jlgaddis/xkeyscore/commit/711ab7cbf647eec4816ec116ecadb4145ecd1fdc)
+Statistics current as of commit: [711ab7c](https://github.com/jlgaddis/xkeyscore/tree/711ab7cbf647eec4816ec116ecadb4145ecd1fdc)
